@@ -1,0 +1,149 @@
+{
+  "titre": "Le Saint Rosaire",
+  "mysteres": [
+    {
+      "categorie": "Mystères Joyeux",
+      "jours": ["Lundi", "Samedi"],
+      "liste": [
+        {
+          "ordre": 1,
+          "nom": "L'Annonciation",
+          "verset": "L'ange lui dit: 'Sois sans crainte, Marie, car tu as trouvé grâce auprès de Dieu.' St Luc 1.30",
+          "intention": "Avec Marie, laissons-nous toucher par l'Amour du Père et adhérons à sa volonté."
+        },
+        {
+          "ordre": 2,
+          "nom": "La Visitation",
+          "verset": "Marie entra chez Zacharie et salua Elisabeth... elle fut remplie de l'esprit Saint. St Luc 1,40",
+          "intention": "Avec Marie, vivons l'amour fraternel, la joie."
+        },
+        {
+          "ordre": 3,
+          "nom": "La Nativité",
+          "verset": "Je vous annonce une grande joie, aujourd'hui vous est né un Sauveur... St Luc 2,10",
+          "intention": "Avec Marie et les bergers, demandons la pauvreté du cœur et l'esprit d'adoration."
+        },
+        {
+          "ordre": 4,
+          "nom": "La Présentation de Jésus au Temple",
+          "verset": "Il l'emmenèrent à Jérusalem pour le présenter au Seigneur. St Luc 2,22",
+          "intention": "A la suite de Jésus, laissons-nous présenter à Dieu par Marie, notre Mère."
+        },
+        {
+          "ordre": 5,
+          "nom": "Jésus au temple à 12 ans",
+          "verset": "Ils le trouvèrent dans le Temple... Il leur dit : 'Je dois être dans la maison de mon Père.' St Luc 2,46",
+          "intention": "Demandons la fidélité aux exigences de l'appel de Dieu sur nous."
+        }
+      ]
+    },
+    {
+      "categorie": "Mystères Lumineux",
+      "jours": ["Jeudi"],
+      "liste": [
+        {
+          "ordre": 1,
+          "nom": "Le Baptême au Jourdain",
+          "verset": "Une voix venue des cieux disait : 'Celui-ci est mon Fils bien-aimé'",
+          "intention": "Avec Marie, entrons dans la mission du Fils bien-aimé par une vie renouvelée."
+        },
+        {
+          "ordre": 2,
+          "nom": "Les Noces de Cana",
+          "verset": "Marie, la mère de Jésus, dit aux servants : 'Tout ce qu'il vous dira faites-le' St Jean 2,5",
+          "intention": "Marie, toi qui as cru que Jésus pouvait changer l'eau en vin, ouvre nos cœurs à la Foi."
+        },
+        {
+          "ordre": 3,
+          "nom": "Jésus annonce le Royaume",
+          "verset": "Le Royaume de Dieu est proche, repentez-vous et croyez à l'Évangile. St Marc 1,15",
+          "intention": "Marie, apprends-nous à conformer notre existence à la volonté de Dieu."
+        },
+        {
+          "ordre": 4,
+          "nom": "La Transfiguration",
+          "verset": "Il fut transfiguré devant eux : son visage devint brillant comme le soleil. St Matthieu 17,2",
+          "intention": "Marie, donne-nous de percevoir la gloire de la divinité de Jésus, pour mieux le suivre."
+        },
+        {
+          "ordre": 5,
+          "nom": "L'institution de l'Eucharistie",
+          "verset": "Prenez et mangez, ceci est mon corps. St Matthieu 26,26",
+          "intention": "Marie, apprends-nous à découvrir l'extraordinaire présence de Dieu dans la Sainte Eucharistie sous les signes du pain et du vin."
+        }
+      ]
+    },
+    {
+      "categorie": "Mystères Douloureux",
+      "jours": ["Mardi", "Vendredi"],
+      "liste": [
+        {
+          "ordre": 1,
+          "nom": "L'Agonie de Jésus",
+          "verset": "Veillez et priez pour ne pas entrer en tentation : l'esprit est ardent en tentation ; l'esprit est ardent, mais la chair est faible. St Marc 14,38",
+          "intention": "Accorde-moi, Seigneur, la grâce de la prière et de l'offrande de ma vie."
+        },
+        {
+          "ordre": 2,
+          "nom": "La Flagellation",
+          "verset": "Les hommes qui le gardaient le bafouaient et le battaient. St Luc 22,63",
+          "intention": "Accorde-moi, Seigneur, le pardon de mes fautes et la grâce de pouvoir pardonner."
+        },
+        {
+          "ordre": 3,
+          "nom": "Le Couronnement d'épines",
+          "verset": "Je suis haut et Saint, mais je suis avec l'homme contrit et humilié. Isaïe 57,15",
+          "intention": "Délivre-moi, Seigneur, de l'esprit de domination, de vanité et d'orgueil."
+        },
+        {
+          "ordre": 4,
+          "nom": "Le Portement de la Croix",
+          "verset": "S'accablant Lui-même de leurs fautes. Il portait le péché des multitudes. Isaïe 53,11",
+          "intention": "Seigneur Jésus, accorde-moi la compassion et la persévérance dans l'amour."
+        },
+        {
+          "ordre": 5,
+          "nom": "Jésus meurt sur la Croix",
+          "verset": "Tu rachetas pour Dieu, au prix de ton sang, des hommes de toute race, langue, peuple et nation. Apocalypse 5,9",
+          "intention": "Donne-moi la conscience de l'amour unique que tu as pour moi."
+        }
+      ]
+    },
+    {
+      "categorie": "Mystères Glorieux",
+      "jours": ["Mercredi", "Dimanche"],
+      "liste": [
+        {
+          "ordre": 1,
+          "nom": "La Résurrection",
+          "verset": "Ne craint pas, je suis le Vivant; je fus mort et me voici vivant pour les siècles des siècles. Apocalypse 1,18",
+          "intention": "Demandons le renouvellement de la Foi et la Gloire de Jésus sur tout l'Univers."
+        },
+        {
+          "ordre": 2,
+          "nom": "L'Ascension",
+          "verset": "Je monte vers mon Père et votre Père, vers mon Dieu et votre Dieu. St Jean 20,17",
+          "intention": "Demandons la confiance et une ferme espérance dans les paroles de Jésus."
+        },
+        {
+          "ordre": 3,
+          "nom": "La Pentecôte",
+          "verset": "Le Consolateur, Le Saint Esprit que le Père enverra en mon nom, c'est Lui qui vous enseignera. St Jean 14,26",
+          "intention": "Avec Marie, demandons une nouvelle Pentecôte d'Amour sur le monde."
+        },
+        {
+          "ordre": 4,
+          "nom": "L'Assomption de Marie",
+          "verset": "Après son Assomption, son rôle ne s'interrompt pas. (Vatican II)",
+          "intention": "Marie, tu es un pont d'amour entre le Ciel et nous ; manifeste ta présence maternelle en nos vies et apprends-nous la sainteté."
+        },
+        {
+          "ordre": 5,
+          "nom": "Le Couronnement de Marie",
+          "verset": "Élevée corps et âme à la gloire du ciel...comme Reine de l'Univers. (Vatican II)",
+          "intention": "Accueillons Marie comme Mère et Reine pour que se réalise pleinement le Royaume de Dieu au ciel et sur le terre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+:root {
+    --couleur-marie: #72A0C1;
+    --bg-color: #f4f7f6;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --text-secondary: #666666;
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #f0f0f0;
+    --text-secondary: #bbbbbb;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s; /* Transition fluide */
+    font-family: sans-serif;
+    touch-action: manipulation; /* Optimise les clics sur mobile */
+    user-select: none;         /* Empêche la sélection de texte */
+    font-family: sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+main{
+    padding: 20px;
+}
+
+header {
+    background-color: var(--couleur-marie);
+    color: #ffffff;
+    padding: 20px;
+}
+
+.mystere-card {
+    background-color: var(--card-bg);
+    color: var(--text-color);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--couleur-marie); /* Une petite barre de couleur */
+    text-align: left;
+}
+
+.ordre {
+    background-color: var(--couleur-marie);
+    background: var(--couleur-marie);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.verset {
+    color: var(--text-secondary);
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 10px;
+}
+
+#theme-toggle {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 2px solid #507abc;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 0.8em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+#theme-toggle:hover {
+    background: var(--couleur-marie);
+    color: #ffffff;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
